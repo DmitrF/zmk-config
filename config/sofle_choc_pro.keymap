@@ -358,7 +358,7 @@
             key-positions = <27 28>;
             slow-release;
             layers = <0 1 2>;
-            timeout-ms = <50>;
+            timeout-ms = <60>;
         };
 
         rs_combo {
@@ -366,21 +366,21 @@
             key-positions = <31 32>;
             slow-release;
             layers = <0 1 2>;
-            timeout-ms = <50>;
+            timeout-ms = <60>;
         };
 
         r-cmd_combo {
             bindings = <&kp RIGHT_COMMAND>;
             key-positions = <19 20>;
             layers = <0 2 1>;
-            timeout-ms = <50>;
+            timeout-ms = <60>;
             slow-release;
         };
 
         l-cmd_combo {
             bindings = <&kp LEFT_COMMAND>;
             key-positions = <16 15>;
-            timeout-ms = <50>;
+            timeout-ms = <60>;
             layers = <0 2 1>;
             slow-release;
         };
