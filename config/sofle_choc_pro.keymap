@@ -384,6 +384,214 @@
             layers = <0 2 1>;
             slow-release;
         };
+
+        l_opt_combo {
+            bindings = <&kp LALT>;
+            key-positions = <13 14>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        l_ctrl_combo {
+            bindings = <&kp LCTRL>;
+            key-positions = <25 26>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        l_cmd_shift_combo {
+            bindings = <&kp LG(LSHFT)>;
+            key-positions = <15 28>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        l_shift_opt_combo {
+            bindings = <&kp LS(LALT)>;
+            key-positions = <14 28>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        l_shift_ctrl_combo {
+            bindings = <&kp LS(LCTRL)>;
+            key-positions = <26 28>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        l_cmd_opt_combo {
+            bindings = <&kp LG(LALT)>;
+            key-positions = <14 15 16>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        l_cmd_ctrl_combo {
+            bindings = <&kp LG(LCTRL)>;
+            key-positions = <15 16 26>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        l_opt_ctrl_combo {
+            bindings = <&kp LA(LCTRL)>;
+            key-positions = <14 25>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        l_cmd_shift_opt_combo {
+            bindings = <&kp LG(LS(LALT))>;
+            key-positions = <14 15 28>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        l_cmd_shift_ctrl_combo {
+            bindings = <&kp LG(LS(LCTRL))>;
+            key-positions = <15 26 28>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        l_shift_opt_ctrl_combo {
+            bindings = <&kp LS(LA(LCTRL))>;
+            key-positions = <14 25 28>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        l_cmd_opt_ctrl_combo {
+            bindings = <&kp LG(LA(LCTRL))>;
+            key-positions = <14 15 16 25>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        l_all_mods_combo {
+            bindings = <&kp LG(LS(LA(LCTRL)))>;
+            key-positions = <14 15 25 28>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        r_opt_combo {
+            bindings = <&kp RALT>;
+            key-positions = <21 22>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        r_ctrl_combo {
+            bindings = <&kp RCTRL>;
+            key-positions = <33 34>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        r_cmd_shift_combo {
+            bindings = <&kp RG(RSHFT)>;
+            key-positions = <20 31>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        r_shift_opt_combo {
+            bindings = <&kp RS(RALT)>;
+            key-positions = <21 31>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        r_shift_ctrl_combo {
+            bindings = <&kp RS(RCTRL)>;
+            key-positions = <31 33>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        r_cmd_opt_combo {
+            bindings = <&kp RG(RALT)>;
+            key-positions = <19 20 21>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        r_cmd_ctrl_combo {
+            bindings = <&kp RG(RCTRL)>;
+            key-positions = <19 20 33>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        r_opt_ctrl_combo {
+            bindings = <&kp RA(RCTRL)>;
+            key-positions = <21 34>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        r_cmd_shift_opt_combo {
+            bindings = <&kp RG(RS(RALT))>;
+            key-positions = <20 21 31>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        r_cmd_shift_ctrl_combo {
+            bindings = <&kp RG(RS(RCTRL))>;
+            key-positions = <20 31 33>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        r_shift_opt_ctrl_combo {
+            bindings = <&kp RS(RA(RCTRL))>;
+            key-positions = <21 31 34>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        r_cmd_opt_ctrl_combo {
+            bindings = <&kp RG(RA(RCTRL))>;
+            key-positions = <19 20 21 34>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
+
+        r_all_mods_combo {
+            bindings = <&kp RG(RS(RA(RCTRL)))>;
+            key-positions = <20 21 31 34>;
+            slow-release;
+            layers = <0 1 2>;
+            timeout-ms = <60>;
+        };
     };
 
     keymap {
