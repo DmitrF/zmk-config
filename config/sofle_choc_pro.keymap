@@ -358,7 +358,7 @@
             key-positions = <27 28>;
             slow-release;
             layers = <0 1 2>;
-            timeout-ms = <70>;
+            timeout-ms = <50>;
         };
 
         rs_combo {
@@ -366,7 +366,23 @@
             key-positions = <31 32>;
             slow-release;
             layers = <0 1 2>;
-            timeout-ms = <70>;
+            timeout-ms = <50>;
+        };
+
+        r-cmd_combo {
+            bindings = <&kp RIGHT_COMMAND>;
+            key-positions = <19 20>;
+            layers = <0 2 1>;
+            timeout-ms = <50>;
+            slow-release;
+        };
+
+        l-cmd_combo {
+            bindings = <&kp LEFT_COMMAND>;
+            key-positions = <16 15>;
+            timeout-ms = <50>;
+            layers = <0 2 1>;
+            slow-release;
         };
     };
 
@@ -409,22 +425,22 @@
         punkt {
             display-name = "punkt";
             bindings = <
-&kp TILDE       &eur_usd DOLLAR LS(LA(N2))  &kp PERCENT  &kp EQUAL  &kp CARET  &kp ASTERISK                           &kp PIPE       &kp LBKT   &kp RBKT           &kp LT    &kp GT        &kp AMPERSAND
-&kp LS(TAB)     &kp TAB                     &kp N7       &kp N8     &kp N9     &kp SLASH     &kp BACKSLASH                           &kp LPAR   &kp RPAR           &kp LBRC  &kp RBRC      &mo 9
-&kp LS(ENTER)   &kp ENTER                   &kp N4       &kp N5     &kp N6     &kp MINUS     &kp UNDERSCORE                          &kp SLASH  &kp AT             &kp HASH  &kp QUESTION  &kp EXCLAMATION
-&kp LEFT_SHIFT  &kp N0                      &kp N1       &kp N2     &kp N3     &kp PLUS      &kp COMMA       &kp DOT  &kp SEMICOLON  &kp COLON  &kp DOUBLE_QUOTES  &kp SQT   &kp GRAVE     &kp RIGHT_SHIFT
-                                            &trans       &trans     &trans     &trans        &trans          &trans   &trans         &trans     &trans             &trans
+&kp TILDE       &eur_usd (DOLLAR) LS(LA(N2))  &kp PERCENT  &kp EQUAL  &kp CARET  &kp ASTERISK                           &kp PIPE       &kp LBKT   &kp RBKT           &kp LT    &kp GT        &kp AMPERSAND
+&kp LS(TAB)     &kp TAB                       &kp N7       &kp N8     &kp N9     &kp SLASH     &kp BACKSLASH                           &kp LPAR   &kp RPAR           &kp LBRC  &kp RBRC      &mo 9
+&kp LS(ENTER)   &kp ENTER                     &kp N4       &kp N5     &kp N6     &kp MINUS     &kp UNDERSCORE                          &kp SLASH  &kp AT             &kp HASH  &kp QUESTION  &kp EXCLAMATION
+&kp LEFT_SHIFT  &kp N0                        &kp N1       &kp N2     &kp N3     &kp PLUS      &kp COMMA       &kp DOT  &kp SEMICOLON  &kp COLON  &kp DOUBLE_QUOTES  &kp SQT   &kp GRAVE     &kp RIGHT_SHIFT
+                                              &trans       &trans     &trans     &trans        &trans          &trans   &trans         &trans     &trans             &trans
             >;
         };
 
         nav {
             display-name = "nav";
             bindings = <
-&none  &none      &none          &none      &none                    &none                                                                &kp RG(BACKSPACE)  &none               &kp LA(UP)    &none          &none         &kp HOME
-&none  &none      &nav_win 10 0  &none      &none                    &none           &kp DEL                                                                 &kp LG(LEFT)        &kp UP        &kp LG(RIGHT)  &kp LG(UP)    &kp PAGE_UP
-&none  &kp LG(A)  &nav_sel 5 0   &none      &none                    &nav_mouse 6 0  &kp BACKSPACE                                                           &kp LEFT            &kp DOWN      &kp RIGHT      &kp RG(DOWN)  &kp PAGE_DOWN
-&none  &kp LG(Z)  &kp LG(X)      &kp LG(C)  &mt LG(LS(LA(V))) LG(V)  &kp LG(LS(Z))   &kp LS(LG(LEFT_BRACKET))  &kp LS(LG(RIGHT_BRACKET))  &kp LA(BACKSPACE)  &kp LA(LEFT_ARROW)  &kp LA(DOWN)  &kp LA(RIGHT)  &none         &kp END
-                  &trans         &trans     &trans                   &trans          &kp LS(ENTER)             &trans                     &trans             &trans              &trans        &trans
+&none  &none      &none          &none      &none                      &none                                                                &kp RG(BACKSPACE)  &none               &kp LA(UP)    &none          &none         &kp HOME
+&none  &none      &nav_win 10 0  &none      &none                      &none           &kp DEL                                                                 &kp LG(LEFT)        &kp UP        &kp LG(RIGHT)  &kp LG(UP)    &kp PAGE_UP
+&none  &kp LG(A)  &nav_sel 5 0   &none      &none                      &nav_mouse 6 0  &kp BACKSPACE                                                           &kp LEFT            &kp DOWN      &kp RIGHT      &kp RG(DOWN)  &kp PAGE_DOWN
+&none  &kp LG(Z)  &kp LG(X)      &kp LG(C)  &mt (LG(LS(LA(V)))) LG(V)  &kp LG(LS(Z))   &kp LS(LG(LEFT_BRACKET))  &kp LS(LG(RIGHT_BRACKET))  &kp LA(BACKSPACE)  &kp LA(LEFT_ARROW)  &kp LA(DOWN)  &kp LA(RIGHT)  &none         &kp END
+                  &trans         &trans     &trans                     &trans          &kp LS(ENTER)             &trans                     &trans             &trans              &trans        &trans
             >;
         };
 
