@@ -387,6 +387,18 @@ path.combo {
 <rect rx="6" ry="6" x="602" y="130" width="28" height="26" class="combo"/>
 <text x="616" y="143" class="combo tap">⇧</text>
 </g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="602" y="74" width="28" height="26" class="combo"/>
+<text x="616" y="87" class="combo tap">
+<tspan x="616" dy="-0.6em">RIGHT</tspan><tspan x="616" dy="1.2em">COMMAND</tspan>
+</text>
+</g>
+<g class="combo combopos-3">
+<rect rx="6" ry="6" x="210" y="74" width="28" height="26" class="combo"/>
+<text x="224" y="87" class="combo tap">
+<tspan x="224" dy="-0.6em">LEFT</tspan><tspan x="224" dy="1.2em">COMMAND</tspan>
+</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 372)" class="layer-ua">
@@ -649,6 +661,18 @@ path.combo {
 <g class="combo combopos-1">
 <rect rx="6" ry="6" x="602" y="130" width="28" height="26" class="combo"/>
 <text x="616" y="143" class="combo tap">⇧</text>
+</g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="602" y="74" width="28" height="26" class="combo"/>
+<text x="616" y="87" class="combo tap">
+<tspan x="616" dy="-0.6em">RIGHT</tspan><tspan x="616" dy="1.2em">COMMAND</tspan>
+</text>
+</g>
+<g class="combo combopos-3">
+<rect rx="6" ry="6" x="210" y="74" width="28" height="26" class="combo"/>
+<text x="224" y="87" class="combo tap">
+<tspan x="224" dy="-0.6em">LEFT</tspan><tspan x="224" dy="1.2em">COMMAND</tspan>
+</text>
 </g>
 </g>
 </g>
@@ -913,6 +937,18 @@ path.combo {
 <rect rx="6" ry="6" x="602" y="130" width="28" height="26" class="combo"/>
 <text x="616" y="143" class="combo tap">⇧</text>
 </g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="602" y="74" width="28" height="26" class="combo"/>
+<text x="616" y="87" class="combo tap">
+<tspan x="616" dy="-0.6em">RIGHT</tspan><tspan x="616" dy="1.2em">COMMAND</tspan>
+</text>
+</g>
+<g class="combo combopos-3">
+<rect rx="6" ry="6" x="210" y="74" width="28" height="26" class="combo"/>
+<text x="224" y="87" class="combo tap">
+<tspan x="224" dy="-0.6em">LEFT</tspan><tspan x="224" dy="1.2em">COMMAND</tspan>
+</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 1117)" class="layer-punkt">
@@ -924,8 +960,10 @@ path.combo {
 </g>
 <g transform="translate(84, 49)" class="key keypos-1">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">€</text>
-<text x="0" y="24" class="key hold">$</text>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-0.9em">Sft+Alt</tspan><tspan x="0" dy="1.2em">+2</tspan>
+</text>
+<text x="0" y="24" class="key hold"><tspan style="font-size: 88%">(DOLLAR)</tspan></text>
 </g>
 <g transform="translate(140, 35)" class="key keypos-2">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1342,7 +1380,7 @@ path.combo {
 <g transform="translate(252, 203)" class="key keypos-40">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">paste</text>
-<text x="0" y="24" class="key hold"><tspan style="font-size: 64%">⌘V · утрим…</tspan></text>
+<text x="0" y="24" class="key hold"><tspan style="font-size: 64%">(LG(LS(LA(…</tspan></text>
 </g>
 <g transform="translate(308, 209)" class="key keypos-41">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>

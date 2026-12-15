@@ -200,8 +200,8 @@ layers:
   - ⌃
   punkt:
   - '~'
-  - t: €
-    h: $
+  - t: Sft+Alt+2
+    h: (DOLLAR)
   - '%'
   - '='
   - ^
@@ -326,7 +326,7 @@ layers:
   - t: copy
     h: ⌘C
   - t: paste
-    h: ⌘V · утрим. без форм.
+    h: (LG(LS(LA(V))))
   - t: redo
     h: ⌘⇧Z
   - t: ← вкладка
@@ -942,3 +942,19 @@ combos:
   - eng
   - ua
   - ru
+- p:
+  - 19
+  - 20
+  k: RIGHT COMMAND
+  l:
+  - eng
+  - ru
+  - ua
+- p:
+  - 16
+  - 15
+  k: LEFT COMMAND
+  l:
+  - eng
+  - ru
+  - ua
