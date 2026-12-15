@@ -21,10 +21,14 @@ config ZMK_BATTERY_UNDERGLOW_BOOT_DELAY_MS
 
 config ZMK_BATTERY_UNDERGLOW_HIGH
     int "From this level (%) and up the colour is green"
-    default 50
+    default 51
+
+config ZMK_BATTERY_UNDERGLOW_MID
+    int "From this level (%) up to HIGH the colour is yellow"
+    default 30
 
 config ZMK_BATTERY_UNDERGLOW_LOW
-    int "Below this level (%) the colour is red; in between it is yellow"
+    int "From this level (%) up to MID the colour is orange; below it red"
     default 20
 
 endif

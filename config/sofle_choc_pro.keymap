@@ -263,7 +263,7 @@
 
     behaviors {
         // Show each half's battery level on its underglow for 3 s
-        // (green / yellow / red); code in src/battery_underglow.c.
+        // (green / yellow / orange / red); code in src/battery_underglow.c.
         // Node name must stay <= 8 chars: it is sent to the right half by name.
         batshow: batshow {
             compatible = "zmk,behavior-battery-underglow";

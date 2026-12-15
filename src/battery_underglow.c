@@ -2,7 +2,8 @@
  * Briefly show the battery level as the RGB underglow colour.
  *
  * Each half reads its own fuel gauge and colours its own LEDs:
- * green >= HIGH %, yellow in between, red < LOW %.
+ * green 51-100 %, yellow 30-50 %, orange 20-29 %, red 0-19 %
+ * (thresholds are CONFIG_ZMK_BATTERY_UNDERGLOW_HIGH / _MID / _LOW).
  * After DURATION_MS the previous colour, effect and on/off state come back.
  *
  * Triggered at power-on (which includes waking from deep sleep, since that
@@ -29,6 +30,7 @@ LOG_MODULE_DECLARE(zmk, CONFIG_ZMK_LOG_LEVEL);
 
 #define HUE_GREEN 120
 #define HUE_YELLOW 50
+#define HUE_ORANGE 25
 #define HUE_RED 0
 
 static struct {
@@ -42,8 +44,11 @@ static uint16_t hue_for_level(uint8_t level) {
     if (level >= CONFIG_ZMK_BATTERY_UNDERGLOW_HIGH) {
         return HUE_GREEN;
     }
-    if (level >= CONFIG_ZMK_BATTERY_UNDERGLOW_LOW) {
+    if (level >= CONFIG_ZMK_BATTERY_UNDERGLOW_MID) {
         return HUE_YELLOW;
+    }
+    if (level >= CONFIG_ZMK_BATTERY_UNDERGLOW_LOW) {
+        return HUE_ORANGE;
     }
     return HUE_RED;
 }
