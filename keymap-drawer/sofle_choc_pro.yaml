@@ -958,3 +958,229 @@ combos:
   - eng
   - ru
   - ua
+- p:
+  - 13
+  - 14
+  k: ⌥
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 25
+  - 26
+  k: ⌃
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 15
+  - 28
+  k: Gui+LSHFT
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 14
+  - 28
+  k: Sft+LALT
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 26
+  - 28
+  k: Sft+LCTRL
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 14
+  - 15
+  - 16
+  k: Gui+LALT
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 15
+  - 16
+  - 26
+  k: Gui+LCTRL
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 14
+  - 25
+  k: Alt+LCTRL
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 14
+  - 15
+  - 28
+  k: Gui+Sft+LALT
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 15
+  - 26
+  - 28
+  k: Gui+Sft+LCTRL
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 14
+  - 25
+  - 28
+  k: Sft+Alt+LCTRL
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 14
+  - 15
+  - 16
+  - 25
+  k: Gui+Alt+LCTRL
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 14
+  - 15
+  - 25
+  - 28
+  k: Gui+Sft+Alt+LCTRL
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 21
+  - 22
+  k: ⌥
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 33
+  - 34
+  k: ⌃
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 20
+  - 31
+  k: Gui+RSHFT
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 21
+  - 31
+  k: Sft+RALT
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 31
+  - 33
+  k: Sft+RCTRL
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 19
+  - 20
+  - 21
+  k: Gui+RALT
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 19
+  - 20
+  - 33
+  k: Gui+RCTRL
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 21
+  - 34
+  k: AltGr+RCTRL
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 20
+  - 21
+  - 31
+  k: Gui+Sft+RALT
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 20
+  - 31
+  - 33
+  k: Gui+Sft+RCTRL
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 21
+  - 31
+  - 34
+  k: Sft+AltGr+RCTRL
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 19
+  - 20
+  - 21
+  - 34
+  k: Gui+AltGr+RCTRL
+  l:
+  - eng
+  - ua
+  - ru
+- p:
+  - 20
+  - 21
+  - 31
+  - 34
+  k: Gui+Sft+AltGr+RCTRL
+  l:
+  - eng
+  - ua
+  - ru
