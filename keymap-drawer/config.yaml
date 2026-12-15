@@ -37,6 +37,7 @@ parse_config:
     # firmware
     "&bootloader": {t: "boot", h: "прошивка"}
     "&sys_reset": {t: "reset", h: "перезап."}
+    "&batshow": {t: "🔋", h: "заряд"}
     # navigation
     "&kp UP": "↑"
     "&kp DOWN": "↓"

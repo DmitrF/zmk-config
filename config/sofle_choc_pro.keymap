@@ -262,6 +262,15 @@
     };
 
     behaviors {
+        // Show each half's battery level on its underglow for 3 s
+        // (green / yellow / red); code in src/battery_underglow.c.
+        // Node name must stay <= 8 chars: it is sent to the right half by name.
+        batshow: batshow {
+            compatible = "zmk,behavior-battery-underglow";
+            #binding-cells = <0>;
+            display-name = "Battery";
+        };
+
         tog_off: tog_off {
             compatible = "zmk,behavior-toggle-layer";
             #binding-cells = <1>;
@@ -680,7 +689,7 @@
 &kp F1  &kp F2             &kp F3          &kp F4          &kp F5        &kp F6                        &kp F7  &kp F8  &kp F9  &kp F10  &kp F11  &kp F12
 &none   &kp LG(SPACE)      &kp LS(LG(N4))  &kp LS(LG(N5))  &kp LC(UP)    &none   &kp DEL                       &none   &none   &none    &to_eng  &none
 &none   &kp LC(LG(SPACE))  &kp LC(LG(Q))   &none           &kp LC(DOWN)  &none   &kp BACKSPACE                 &none   &none   &none    &to_ua   &none
-&none   &none              &none           &kp LC(C)       &none         &none   &none          &mo 8  &none   &none   &none   &none    &to_ru   &kp RIGHT_SHIFT
+&none   &none              &none           &kp LC(C)       &batshow      &none   &none          &mo 8  &none   &batshow  &none   &none    &to_ru   &kp RIGHT_SHIFT
                            &none           &none           &none         &none   &none          &none  &none   &none   &none   &none
             >;
         };

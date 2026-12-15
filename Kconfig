@@ -1,0 +1,30 @@
+# Battery level shown on the RGB underglow (src/battery_underglow.c)
+
+config ZMK_BATTERY_UNDERGLOW
+    bool "Briefly show the battery level as the underglow colour"
+    default y
+    depends on ZMK_RGB_UNDERGLOW && ZMK_BATTERY_REPORTING
+
+if ZMK_BATTERY_UNDERGLOW
+
+config ZMK_BATTERY_UNDERGLOW_DURATION_MS
+    int "How long the battery colour stays on, ms"
+    default 3000
+
+config ZMK_BATTERY_UNDERGLOW_ON_BOOT
+    bool "Show the battery colour at power-on and on wake from deep sleep"
+    default y
+
+config ZMK_BATTERY_UNDERGLOW_BOOT_DELAY_MS
+    int "Delay after boot before showing, ms (lets settings and battery load)"
+    default 1000
+
+config ZMK_BATTERY_UNDERGLOW_HIGH
+    int "From this level (%) and up the colour is green"
+    default 50
+
+config ZMK_BATTERY_UNDERGLOW_LOW
+    int "Below this level (%) the colour is red; in between it is yellow"
+    default 20
+
+endif

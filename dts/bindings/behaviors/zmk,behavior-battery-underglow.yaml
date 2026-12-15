@@ -1,0 +1,5 @@
+description: Briefly show the battery level of each half as the underglow colour
+
+compatible: "zmk,behavior-battery-underglow"
+
+include: zero_param.yaml
